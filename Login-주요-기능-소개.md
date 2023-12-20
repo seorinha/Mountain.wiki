@@ -6,6 +6,7 @@
 ### ➡️ view
 <details>
 <summary></summary>
+
 ![로그인 로그아웃](https://github.com/seorinha/Mountain/assets/143993635/53b54c24-78d6-48ba-8c32-6dc462802d45)
 
 </details>
