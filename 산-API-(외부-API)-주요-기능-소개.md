@@ -1,4 +1,4 @@
-✅ 산 API (외부 API) 
+### ✅ 산 API (외부 API) 
 
 ![홈화면](https://github.com/seorinha/Mountain/assets/143993635/001ba1b4-93e3-493a-ae1f-53225f7cc393)
 
